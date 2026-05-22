@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6rM3G9ZpAgw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\EQUIPO\\Proyectos\\mailbox\\mailbox.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\EQUIPO\\.nuget\\packages\\fsharp.core\\10.1.204\\fsharp.core.10.1.204.nupkg.sha512"
+  ],
+  "logs": []
+}

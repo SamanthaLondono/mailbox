@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="mailbox">
+    <resource name="FSharpSignatureData.mailbox" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.mailbox" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.mailbox" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.mailbox" action="remove"></resource>
+    <resource name="FSharpOptimizationData.mailbox" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.mailbox" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.mailbox" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.mailbox" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.mailbox" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.mailbox" action="remove"></resource>
+  </assembly>
+</linker>
